@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VolumeTile</string>
+    <string name="tile_label">音量等级</string>
+    <string name="tile_description">显示当前媒体音量等级，点击打开系统音量面板</string>
+</resources>
