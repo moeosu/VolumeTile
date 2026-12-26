@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.moeosu.volumetile"
-    compileSdk = 37
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.moeosu.volumetile"
