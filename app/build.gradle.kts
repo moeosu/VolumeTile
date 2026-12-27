@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.moeosu.volumetile"
+    namespace = "com.volumetile"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.moeosu.volumetile"
+        applicationId = "com.volumetile"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
