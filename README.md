@@ -7,6 +7,8 @@ An Android Quick Settings tile that displays the current media volume level and 
 - Shows the media volume level as `current/maximum` (for example, `12/15`).
 - Renders the current level as the tile icon.
 - Opens the system volume UI without intentionally changing the volume.
+- Lets you set the media volume directly with numeric input and +/-10 / +/-1 controls.
+- Validates input against the device's supported volume range.
 - Supports Android 8.0 (API 26) and newer.
 
 ## Add the tile
@@ -23,7 +25,7 @@ The tile reports the **media** stream volume. Android device manufacturers may c
 
 Requirements:
 - JDK 17
-- Android SDK Platform 37
+- Android SDK Platform 36
 - Gradle 9.6.0
 
 Open the project in a recent Android Studio version, or build from a terminal with Gradle installed:
