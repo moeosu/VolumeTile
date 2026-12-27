@@ -26,7 +26,7 @@ The tile reports the **media** stream volume. Android device manufacturers may c
 Requirements:
 - JDK 17
 - Android SDK Platform 36
-- Gradle 9.6.0
+- Gradle 9.9.4
 
 Open the project in a recent Android Studio version, or build from a terminal with Gradle installed:
 
